@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heater Scope Support</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1c1c1e; --muted: #6e6e73; --accent: #d70015; --rule: #e5e5ea; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #000000; --fg: #f2f2f7; --muted: #98989d; --accent: #ff453a; --rule: #2c2c2e; }
+  }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 24px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--rule); }
+  a { color: var(--accent); }
+  ol, ul { padding-left: 1.3em; }
+  li { margin: 6px 0; }
+  .muted { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Heater Scope Support</h1>
+  <p>Heater Scope measures pitch velocity, movement and spin from a single iPhone or iPad on a tripod
+  behind the pitcher.</p>
+
+  <h2>Get help or report a problem</h2>
+  <p>Open an issue at
+  <a href="https://github.com/clueless187-8/heater-scope-privacy/issues">github.com/clueless187-8/heater-scope-privacy/issues</a>.
+  Include your device model, the pitching distance and tripod settings, and what you saw.</p>
+
+  <h2>Setting up</h2>
+  <ol>
+    <li>Put the device on a tripod <strong>behind the rubber</strong>, in landscape (either way up), offset
+      toward the pitcher's throwing arm and aimed at home plate.</li>
+    <li>Tape-measure from the center of the rubber to the lens: distance behind the rubber, sideways offset to
+      the arm side, and lens height. Enter them in Setup. They set the scale, so measure carefully.</li>
+    <li>Pick the pitching distance (60′6″ down to 40′) and the pitcher's throwing hand.</li>
+    <li>Set the strike zone top and bottom for the hitter (default 3.5 ft / 1.5 ft).</li>
+    <li>Open Camera, tap the <strong>center of the front edge of home plate</strong> (the pitcher's side) on the screen to calibrate, lock the
+      shutter once the exposure settles, then record each pitch.</li>
+  </ol>
+
+  <h2>Tips for good tracking</h2>
+  <ul>
+    <li>Good light helps most: outdoors in daylight or a bright indoor cage.</li>
+    <li>Keep the tripod still; re-tap the plate if it moves.</li>
+    <li>A plain background behind the ball's flight (no flickering lights or moving people) reduces misses.</li>
+    <li>Use the highest frame rate your device offers (240 fps where available).</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p>Heater Scope collects no personal data; everything stays on your device.
+  See the <a href="./">privacy policy</a>.</p>
+
+  <p class="muted">Measurements are estimates from a single camera and depend on careful setup.</p>
+</main>
+</body>
+</html>
